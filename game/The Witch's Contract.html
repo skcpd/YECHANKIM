@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+  <title>마녀의 계약서</title>
+  <style>
+    html, body { margin: 0; height: 100%; overflow: hidden; background: #1b1530; }
+    #game { position: fixed; inset: 0; touch-action: none; }
+    canvas { display: block; touch-action: none; }
+  </style>
+</head>
+<body>
+  <div id="game"></div>
+  <script src="https://cdn.jsdelivr.net/npm/phaser@3.80.1/dist/phaser.min.js"></script>
+  <script>
+    // 고친 파일을 브라우저가 예전 것(캐시)으로 실행하지 않도록, 매번 주소 끝에 다른 값을 붙여 새로 받습니다.
+    // async = false 로 데이터 → 게임 순서를 지킵니다.
+    const version = Date.now();
+    for (const file of ['2026-11-28_data.js', '2026-12-02_sprites.js', '2026-11-28_game.js']) {
+      const s = document.createElement('script');
+      s.src = `${file}?v=${version}`;
+      s.async = false;
+      document.body.appendChild(s);
+    }
+  </script>
+</body>
+</html>
