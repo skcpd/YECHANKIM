@@ -46,7 +46,6 @@
     padding:64px 20px 80px;
   }
 
-  /* ---------- window chrome ---------- */
   .window{
     background:var(--panel);
     border:1px solid var(--border);
@@ -91,7 +90,6 @@
     letter-spacing:0.01em;
   }
 
-  /* ---------- hero / boot sequence ---------- */
   .hero{ padding:40px 28px 36px; }
 
   .boot-line{
@@ -156,7 +154,6 @@
     50%,100%{ opacity:0; }
   }
 
-  /* ---------- inspector panels ---------- */
   .panels{ margin-top:28px; display:flex; flex-direction:column; gap:16px; }
 
   .panel{
@@ -260,7 +257,6 @@
     margin-top:1px;
   }
 
-  /* ---------- portfolio items ---------- */
   .section-label{
     margin:34px 2px 2px;
     font-family:var(--mono);
@@ -307,7 +303,6 @@
   a.link-btn:focus-visible{ outline:2px solid var(--accent); outline-offset:2px; }
   .link-btn.pending{ color:var(--text-muted); border-color:var(--border); border-style:dashed; }
 
-  /* ---------- contact ---------- */
   .contact-line{
     display:flex;
     align-items:center;
@@ -577,7 +572,6 @@
 </div>
 
 <script>
-  // panel collapse/expand
   document.querySelectorAll('.panel-header').forEach(function(btn){
     btn.addEventListener('click', function(){
       var panel = btn.closest('.panel');
@@ -586,7 +580,6 @@
     });
   });
 
-  // copy email
   var copyBtn = document.getElementById('copyBtn');
   copyBtn.addEventListener('click', function(){
     navigator.clipboard.writeText('kknsde@naver.com').then(function(){

@@ -85,7 +85,6 @@
   .callout strong { font-size: 16px; }
   .callout p { margin: 6px 0 0; color: var(--text-secondary); font-size: 15px; }
 
-  /* chart */
   .chart-wrap { position: relative; }
   svg.chart { width: 100%; height: auto; display: block; overflow: visible; }
   .chart text { font-family: inherit; fill: var(--text-secondary); font-size: 12px; }
@@ -113,7 +112,6 @@
   th, td { text-align: left; padding: 9px 10px; border-bottom: 1px solid var(--border); vertical-align: top; }
   th { color: var(--text-muted); font-weight: 600; font-size: 12.5px; }
 
-  /* causes */
   .causes { display: grid; gap: 12px; }
   .cause { display: grid; grid-template-columns: 40px 1fr; gap: 14px; background: var(--surface-1); border: 1px solid var(--border); border-radius: 12px; padding: 16px 18px; }
   .cause .n { width: 32px; height: 32px; border-radius: 50%; background: var(--accent-soft); color: var(--series-1); font-weight: 700; display: grid; place-items: center; font-size: 14px; }
@@ -152,7 +150,7 @@
   </div>
 
   <div class="callout">
-    <strong>35→5는 상승 폭이 크게 보이는 비교입니다</strong>
+    <strong>평소 순위와 비교하면 15위 → 3~5위</strong>
     <p>10/1에는 구글 15위였다가 4주년 직전 20계단이 빠진 상태였습니다. 평소 수준(15위 전후)과 비교하면 15위에서 3~5위권으로 올라온 것이 더 정확한 비교입니다.</p>
   </div>
 
@@ -164,7 +162,7 @@
         <svg class="chart" id="chart" viewBox="0 0 720 320" role="img" aria-label="한국 구글 매출 순위 변화: 10월 1일 15위, 10월 29일 35위, 11월 2일 3위, 11월 5일 5위"></svg>
         <div class="tip" id="tip"></div>
       </div>
-      <p class="chart-note">점을 가리키면 상세가 보입니다. 점 사이의 선은 이어 그린 것이고, 그 사이 날짜의 측정값은 없습니다. 10/29 점은 업데이트 점검(00:00~07:00) 직후 오전에 캡처한 값이라 업데이트 효과가 반영되기 전으로 추정합니다.</p>
+      <p class="chart-note">점에 마우스를 올리면 순위가 보입니다. 순위를 기록한 날은 점으로 찍힌 날짜뿐입니다. 10/29 점은 업데이트 점검(00:00~07:00) 직후 오전에 캡처한 값이라 업데이트 효과가 반영되기 전으로 추정합니다.</p>
       <details>
         <summary>표로 보기</summary>
         <table>
@@ -184,22 +182,22 @@
 
   <section>
     <h2>상승 원인</h2>
-    <p class="sub">기사와 공지에서 확인한 내용입니다. 요소별 기여도는 어느 기사에도 나오지 않아 중요도 순서는 추정입니다.</p>
+    <p class="sub">기사와 공지를 바탕으로 정리했습니다. 순서는 제가 중요하다고 본 순서입니다.</p>
     <div class="causes">
 
       <div class="cause">
         <div class="n">1</div>
         <div>
-          <h3>무료 뽑기 230회<span class="tag">확인</span></h3>
+          <h3>무료 뽑기 230회</h3>
           <p>이벤트 보상과 무료 모집을 합쳐 최대 230회. 마리안·홍련 각각 최대 21회 무료 모집, 매일 무료 모집, 접속 보상으로 고급 모집 티켓 10장과 선택 모집 티켓 10장이 나옵니다.</p>
-          <p style="margin-top:6px">추정: 무료로 복귀해서 받은 뒤, 마음에 드는 캐릭터에 추가 결제하는 흐름이 만들어집니다.</p>
+          <p style="margin-top:6px">무료 뽑기로 돌아온 유저가 마음에 드는 캐릭터에 추가로 결제하게 만드는 구조로 보입니다.</p>
         </div>
       </div>
 
       <div class="cause">
         <div class="n">2</div>
         <div>
-          <h3>신규 픽업 캐릭터 두 번에 나눠 투입<span class="tag">확인</span></h3>
+          <h3>신규 픽업 캐릭터 두 번에 나눠 투입</h3>
           <ul>
             <li>마리안: 퀸 (10/29–11/19)</li>
             <li>홍련: 신살 (11/5–11/26)</li>
@@ -212,7 +210,7 @@
       <div class="cause">
         <div class="n">3</div>
         <div>
-          <h3>복귀 유저 유도<span class="tag">확인</span></h3>
+          <h3>복귀 유저 유도</h3>
           <p>24일 이상 미접속자 대상 RISE AGAIN 복귀 이벤트와 복귀 전용 패키지, 성장 지원 시스템 싱크로 부스트가 함께 들어왔습니다. 순위가 빠졌던 구간에 이탈한 유저를 다시 불러오는 장치로 보입니다.</p>
         </div>
       </div>
@@ -220,7 +218,7 @@
       <div class="cause">
         <div class="n">4</div>
         <div>
-          <h3>대형 스토리와 콘텐츠<span class="tag">확인</span></h3>
+          <h3>대형 스토리와 콘텐츠</h3>
           <p>메인 스토리 49·50챕터(최종 결전), 풀 보이스 이벤트 MARIA-n, 신규 보스, 한정 코스튬 재판매, 구매 이벤트 AFFECTION TRAIL이 추가됐습니다.</p>
         </div>
       </div>
@@ -228,7 +226,7 @@
       <div class="cause">
         <div class="n">5</div>
         <div>
-          <h3>외부 마케팅<span class="tag">효과 미확인</span></h3>
+          <h3>외부 마케팅 (효과는 알 수 없음)</h3>
           <p>스텔라 블레이드 리듬게임 콜라보, 무신사 팝업(11/6–11/19 성수), 용산·홍대 옥외광고(10/29–11/11), 치지직 드롭스, 글로벌 창작대회가 진행됩니다. 순위에 얼마나 기여했는지는 기사에 없습니다.</p>
         </div>
       </div>
@@ -236,7 +234,7 @@
       <div class="cause">
         <div class="n">6</div>
         <div>
-          <h3>글로벌 동시 상승<span class="tag">확인</span></h3>
+          <h3>글로벌 동시 상승</h3>
           <p>일본 구글 1위, 대만 구글 5위, 일본·대만 앱스토어 당일 각 2위로 한국만의 현상이 아닙니다. ZDNet은 3주년(2025년 11월)에도 일본 앱스토어 2위, 국내 한때 1위였다고 비교해 "주요 업데이트마다 순위가 오르는 패턴"으로 서술했습니다.</p>
         </div>
       </div>
@@ -245,13 +243,13 @@
   </section>
 
   <section>
-    <h2>한계와 다음 확인</h2>
+    <h2>한계와 앞으로 볼 것</h2>
     <div class="card">
       <ul class="limits">
         <li>모든 기사가 상승 원인을 "4주년 업데이트 전반"으로만 서술합니다. 요소별 기여도 분리는 없습니다.</li>
         <li>매출액·다운로드 수치는 어느 기사에도 없습니다. 순위는 상대 위치일 뿐입니다.</li>
         <li>모바일인덱스는 제3자 집계라 실제 매출과 차이가 있을 수 있고, 실시간 순위는 시각에 따라 바뀝니다.</li>
-        <li>10/29 캡처가 업데이트 반영 전이었다는 설명은 추정입니다. 10/29 오후~10/30 캡처로 확인할 수 있습니다.</li>        <li>플레이포럼 기사는 접속 오류로 읽지 못했습니다.</li>
+        <li>10/29 캡처가 업데이트 반영 전이었다는 설명은 추정입니다. 10/29 오후~10/30 캡처로 확인할 수 있습니다.</li>
         <li>다음 확인: 11/5 홍련 픽업 효과(일별 순위), 3주년 업데이트 후 곡선과의 비교.</li>
       </ul>
     </div>
@@ -307,7 +305,6 @@
        (dt.getUTCMonth() + 1) + "/" + dt.getUTCDate());
   });
 
-  // 4주년 업데이트 기준선
   el("line", { x1: x(28), x2: x(28), y1: m.t - 8, y2: H - m.b, "class": "event" });
   el("text", { x: x(28) - 6, y: m.t - 14, "text-anchor": "end" }, "10/29 4주년 업데이트");
 

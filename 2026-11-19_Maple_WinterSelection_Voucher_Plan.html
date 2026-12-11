@@ -59,14 +59,12 @@
   .card.good{border-top:3px solid var(--green)}
   .card.bad{border-top:3px solid var(--red)}
   .card.hl{border-color:var(--navy);background:var(--navy-soft)}
-  /* stats */
   .stats{display:grid;grid-template-columns:repeat(6,1fr);gap:0;margin:22px 0 8px;border:1px solid var(--border);border-radius:6px;background:var(--panel);overflow:hidden}
   .stat{padding:16px 10px;text-align:center;border-right:1px solid var(--border)}
   .stat:last-child{border-right:0}
   .stat .n{font-size:26px;font-weight:700;color:var(--navy);line-height:1.1}
   .stat .n small{font-size:13px;color:var(--muted);font-weight:400}
   .stat .l{font-size:12.5px;color:var(--muted);margin-top:6px}
-  /* timeline */
   .tl{display:grid;grid-template-columns:repeat(6,1fr);position:relative;margin:22px 0 8px}
   .tl::before{content:"";position:absolute;left:0;right:0;top:8px;height:2px;background:var(--border)}
   .tl-i{position:relative;padding:26px 8px 0 0}
@@ -75,7 +73,6 @@
   .tl-i .d{font-size:12px;color:var(--muted)}
   .tl-i b{display:block;font-size:14px;margin:1px 0}
   .tl-i span{display:block;font-size:12.5px;color:var(--muted);line-height:1.45}
-  /* matrix */
   .mx{display:grid;grid-template-columns:110px repeat(3,1fr);gap:6px;margin:12px 0}
   .mx .h{padding:10px 12px;border-radius:6px;font-weight:700;font-size:14px}
   .mx .h small{display:block;font-weight:400;font-size:12px;opacity:.85}
@@ -88,7 +85,6 @@
   .formula .box{width:42px;height:42px;border-radius:6px;display:flex;align-items:center;justify-content:center;font-weight:700;color:#fff}
   .formula .op{color:var(--muted)}
   .formula .res{font-size:22px;color:var(--navy);font-weight:700}
-  /* flow */
   .flow{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin:14px 0}
   .step{background:var(--panel);border:1px solid var(--border);padding:14px;position:relative;font-size:13.5px}
   .step:not(:last-child)::after{content:"";position:absolute;right:-7px;top:50%;width:12px;height:12px;background:var(--panel);border-top:1px solid var(--border);border-right:1px solid var(--border);transform:translateY(-50%) rotate(45deg);z-index:2}
@@ -97,7 +93,6 @@
   .step span.d{color:var(--muted)}
   .step.hl{background:var(--navy-soft);border-color:var(--navy)}
   .step.hl:not(:last-child)::after{background:var(--navy-soft);border-color:var(--navy)}
-  /* bars */
   .bars{margin:10px 0}
   .bar-row{display:grid;grid-template-columns:130px 1fr 70px;gap:10px;align-items:center;margin:8px 0;font-size:13.5px}
   .bar-row .t{height:20px;background:var(--soft);border-radius:3px;overflow:hidden;display:flex}
@@ -107,7 +102,6 @@
   .disc{background:repeating-linear-gradient(45deg,#e9c9c9,#e9c9c9 5px,#fff 5px,#fff 10px)}
   .legend{display:flex;flex-wrap:wrap;gap:14px;font-size:12.5px;color:var(--muted);margin:6px 0}
   .legend i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:5px;vertical-align:-1px}
-  /* gantt */
   .gantt{margin:12px 0;font-size:12.5px;background:var(--panel);border:1px solid var(--border);border-radius:6px;padding:8px 14px}
   .gt-row{display:grid;grid-template-columns:110px 1fr;align-items:center;min-height:34px;border-bottom:1px solid var(--soft)}
   .gt-row:last-child{border-bottom:0}
@@ -119,13 +113,11 @@
   .gt-ax span{position:absolute;top:0}
   .gt-vote{position:absolute;top:6px;width:14px;height:14px;background:var(--red);transform:rotate(45deg);border-radius:2px}
   .gt-lbl{position:absolute;top:3px;font-size:11px;line-height:20px}
-  /* risk matrix */
   .rm{display:grid;grid-template-columns:70px repeat(3,1fr);gap:6px;margin:12px 0}
   .rm .ax{font-size:12px;color:var(--muted);display:flex;align-items:center;justify-content:center;text-align:center}
   .rm .cell{min-height:70px;border-radius:6px;border:1px solid var(--border);padding:6px;display:flex;flex-wrap:wrap;gap:5px;align-content:flex-start}
   .lv1{background:#f0f5f1} .lv2{background:#f8f2e6} .lv3{background:#f6e8e8}
   .chip{font-size:12px;padding:2px 9px;border-radius:3px;background:var(--panel);border:1px solid var(--border);white-space:nowrap}
-  /* sim */
   .sim{background:var(--panel);border:1px solid var(--border);border-radius:6px;padding:16px;margin:12px 0}
   .sim-row{display:grid;grid-template-columns:130px repeat(3,1fr);gap:8px;align-items:stretch;margin-bottom:8px}
   .sim-row .slot{font-size:12.5px;color:var(--muted);display:flex;align-items:center}
@@ -137,7 +129,6 @@
   .sim-out div{margin:2px 0}
   .sim-out .big{font-weight:700;color:var(--navy)}
   .sim-reset{margin-top:10px;font:inherit;font-size:12.5px;color:var(--muted);background:none;border:1px solid var(--border);border-radius:5px;padding:4px 12px;cursor:pointer}
-  /* vote diagram */
   .vote{display:flex;align-items:center;justify-content:center;gap:12px;flex-wrap:wrap;margin:16px 0}
   .vote .cands{display:flex;flex-direction:column;gap:6px}
   .vote .cand{padding:5px 14px;border-radius:4px;border:1px solid var(--border);background:var(--panel);font-size:13px}
@@ -152,14 +143,12 @@
   .src li{font-size:13.5px}
   .bars.wide .bar-row{grid-template-columns:170px 1fr 70px}
   .g{background:#9aa4b0}
-  /* concept board */
   .scenes{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:12px 0}
   .scene{background:var(--panel);border:1px solid var(--border);border-radius:6px;overflow:hidden}
   .scene svg{display:block;width:100%;height:auto}
   .scene .cap{padding:8px 12px;font-size:13px}
   .scene .cap b{display:block}
   .scene .cap span{color:var(--muted);font-size:12px}
-  /* wireframes */
   .wf{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:12px 0}
   .phone{background:var(--panel);border:2px solid #9aa4b0;border-radius:16px;padding:14px;min-height:300px;display:flex;flex-direction:column;gap:8px}
   .phone .bar{font-size:12.5px;font-weight:700;border-bottom:1px solid var(--border);padding-bottom:6px}
@@ -178,7 +167,6 @@
   .phone .prev{height:90px;background:var(--soft);border-radius:6px;display:flex;align-items:center;justify-content:center;font-size:12px;color:var(--muted)}
   .phone .txt{font-size:13px;text-align:center}
   .phone .warn{font-size:12.5px;text-align:center;color:var(--red)}
-  /* why list */
   .why{background:var(--panel);border:1px solid var(--border);border-radius:6px;margin:12px 0}
   .why-row{display:grid;grid-template-columns:210px 1fr;gap:16px;padding:10px 16px;border-bottom:1px solid var(--soft);font-size:14px}
   .why-row:last-child{border-bottom:0}
@@ -237,12 +225,11 @@
 
 <main>
 
-<!-- ===== 0. OVERVIEW ===== -->
 <section id="overview">
   <h1>윈터 셀렉션 교환권</h1>
   <p class="sub" style="font-size:16px">메이플스토리 겨울 쇼케이스 SELECTION을 모티브로 한 시즌 한정 외형 아이템</p>
   <div class="meta">
-    <div>작성일 2026-11-19 · 포트폴리오·과제용</div>
+    <div>작성일 2026-11-19</div>
     <div>작성 김예찬</div>
   </div>
 
@@ -255,20 +242,13 @@
     <div class="stat"><div class="n">6<small>주</small></div><div class="l">시즌 한정</div></div>
   </div>
 
-  <h3>핵심 3줄</h3>
+  <h3>요약</h3>
   <ul class="lines">
     <li>교환권을 쓰는 순간 직접 고릅니다</li>
     <li>캐릭터 코디와 홈 꾸미기를 연동합니다</li>
     <li>사용 전 경매장에서 1회 교환합니다</li>
   </ul>
 
-  <h3>표기 안내</h3>
-  <div class="chips">
-    <span><span class="tag t-fact">확인됨</span> 기사·공지로 확인</span>
-    <span><span class="tag t-assume">가정</span> 기획자가 정한 값</span>
-    <span><span class="tag t-guess">추측</span> 흐름에서 추론</span>
-    <span><span class="tag t-assume">제안</span> 이 기획의 제안</span>
-  </div>
   <div class="note">
     <div>가상 기획입니다.</div>
     <div>쇼케이스는 아직 열리지 않았습니다.</div>
@@ -276,10 +256,9 @@
   </div>
 </section>
 
-<!-- ===== 1. BACKGROUND ===== -->
 <section id="background">
   <h2>1. 배경: 최근 메이플스토리의 흐름</h2>
-  <p class="sub">근거가 되는 흐름입니다 <span class="tag t-fact">확인됨</span></p>
+  <p class="sub">근거가 되는 흐름입니다</p>
 
   <div class="tl">
     <div class="tl-i"><div class="d">2024.12</div><b>NEXT</b><span>월드 통합<br>편의 개선</span></div>
@@ -296,7 +275,7 @@
     <div class="card"><h4>IP 협업</h4><p>티니핑에 이어 블루 아카이브</p></div>
     <div class="card"><h4>홈이 소비처로</h4><p>일러스트를 홈 가구로 전시</p></div>
     <div class="card"><h4>선택형 보상</h4><p>패스에서 세트 중 선택</p></div>
-    <div class="card"><h4>시간 압축</h4><p>보스 제한 시간·체력 2/3 <span class="tag t-fact">확인됨</span></p><p>꾸미기 소비로 이어질 가능성 <span class="tag t-guess">추측</span></p></div>
+    <div class="card"><h4>시간 압축</h4><p>보스 제한 시간·체력 2/3</p><p>꾸미기 소비로 이어질 가능성</p></div>
   </div>
 
   <h3>12/12 겨울 쇼케이스 "SELECTION"</h3>
@@ -327,25 +306,23 @@
   </div>
 </section>
 
-<!-- ===== 2. CONCEPT ===== -->
 <section id="concept">
   <h2>2. 모티브와 컨셉</h2>
   <p class="sub">"고르는 행사"를 "고르는 상품"으로 옮깁니다</p>
   <div class="grid3">
     <div class="card"><div class="label">선택</div><h4>고르는 재미</h4><p>교환권을 쓸 때 후보 3종 중 선택</p></div>
     <div class="card"><div class="label">연동</div><h4>캐릭터와 홈</h4><p>코디와 홈 가구를 한 세트로</p></div>
-    <div class="card"><div class="label">투표</div><h4>이용자가 정하는 시즌</h4><p>투표로 테마 선정 <span class="tag t-assume">제안</span></p></div>
+    <div class="card"><div class="label">투표</div><h4>이용자가 정하는 시즌</h4><p>투표로 테마 선정</p></div>
   </div>
   <h3>차별화</h3>
   <ul class="lines">
     <li>펫·소울 스킨·컷인과 겹치지 않음</li>
     <li>"고르는 구조"가 핵심</li>
-    <li>컬래버 코디는 확률형 컬렉션 <span class="tag t-fact">확인됨</span></li>
+    <li>컬래버 코디는 확률형 컬렉션</li>
     <li>이 상품은 확률 없는 확정 선택형</li>
   </ul>
 </section>
 
-<!-- ===== 3. DEMAND ===== -->
 <section id="demand">
   <h2>3. 수요 검토: 정말 살까?</h2>
   <p class="sub">홈 가구 판매 데이터는 없습니다. 가설로 다룹니다.</p>
@@ -353,16 +330,16 @@
     <div class="card good">
       <h4>유리한 요소</h4>
       <ul class="lines">
-        <li>홈은 반응이 좋은 콘텐츠 <span class="tag t-fact">확인됨</span></li>
-        <li>컬래버가 일러스트를 홈에 전시 <span class="tag t-fact">확인됨</span></li>
-        <li>코디·명찰 수집 상품 운영 중 <span class="tag t-fact">확인됨</span></li>
+        <li>홈은 반응이 좋은 콘텐츠</li>
+        <li>컬래버가 일러스트를 홈에 전시</li>
+        <li>코디·명찰 수집 상품 운영 중</li>
       </ul>
     </div>
     <div class="card bad">
       <h4>불리한 요소</h4>
       <ul class="lines">
-        <li>홈 가구는 무료 획득 경로 많음 <span class="tag t-fact">확인됨</span></li>
-        <li>홈은 방문자만 봄 <span class="tag t-guess">추측</span></li>
+        <li>홈 가구는 무료 획득 경로 많음</li>
+        <li>홈은 방문자만 봄</li>
         <li>캐시템 가격 불만 (2019, 오래됨)</li>
       </ul>
     </div>
@@ -377,7 +354,6 @@
   </div>
 </section>
 
-<!-- ===== 4. STRUCTURE ===== -->
 <section id="structure">
   <h2>4. 상품 구조: 4슬롯 × 3종</h2>
   <div class="formula">
@@ -388,7 +364,7 @@
     <span class="res">81가지 조합</span>
   </div>
 
-  <h3>예시 테마 "윈터 셀렉션" <span class="tag t-assume">가정</span></h3>
+  <h3>예시 테마 "윈터 셀렉션"</h3>
   <p class="sub">실제 테마는 투표로 정하길 제안합니다. 이 표는 예시입니다.</p>
   <div class="mx">
     <div></div>
@@ -402,7 +378,7 @@
     <div class="rl">④ 홈 테마</div><div class="c">눈 내리는 마을</div><div class="c">공연장</div><div class="c">오로라 하늘</div>
   </div>
 
-  <h3>무드별 홈 컨셉 스케치 <span class="tag t-assume">예시</span></h3>
+  <h3>무드별 홈 컨셉 스케치</h3>
   <p class="sub">실제 아트가 아닌 구상용 스케치입니다.</p>
   <div class="scenes">
     <div class="scene">
@@ -457,11 +433,10 @@
   </div>
 </section>
 
-<!-- ===== 5. SIMULATOR ===== -->
 <section id="sim">
   <h2>5. 화면 구성과 조합 체험</h2>
 
-  <h3>교환권 사용 화면 와이어프레임 <span class="tag t-assume">예시</span></h3>
+  <h3>교환권 사용 화면 와이어프레임</h3>
   <p class="sub">선택 → 확정 → 완성 알림 순서입니다.</p>
   <div class="wf">
     <div class="phone">
@@ -496,7 +471,6 @@
   <div class="sim" id="simBox" aria-live="polite"></div>
 </section>
 
-<!-- ===== 6. SALES ===== -->
 <section id="sales">
   <h2>6. 판매·가격·거래</h2>
 
@@ -508,7 +482,7 @@
     <div class="step"><div class="n">STEP 4</div><b>귀속</b><span class="d">받은 파츠는 계정 귀속</span></div>
   </div>
 
-  <h3>슬롯별 가격 <span class="tag t-assume">가정</span></h3>
+  <h3>슬롯별 가격</h3>
   <div class="bars">
     <div class="bar-row"><span>① 캐릭터 코디</span><div class="t"><i class="s1" style="width:100%"></i></div><span class="v">9,900원</span></div>
     <div class="bar-row"><span>③ 홈 대표 가구</span><div class="t"><i class="s3" style="width:60.6%"></i></div><span class="v">6,000원</span></div>
@@ -539,7 +513,7 @@
   <div class="legend"><span><i style="background:var(--navy)"></i>캐릭터 14,400원 (58%)</span><span><i style="background:var(--green)"></i>홈 10,500원 (42%)</span></div>
 
   <h3>가격 근거: 컬래버 가격과 비교</h3>
-  <p class="sub">컬래버 가격은 공식 게시물과 인벤 기사 기준입니다 <span class="tag t-fact">확인됨</span></p>
+  <p class="sub">컬래버 가격은 공식 게시물과 인벤 기사 기준입니다</p>
   <div class="bars wide">
     <div class="bar-row"><span>컬래버 코디 컬렉션 1회</span><div class="t"><i class="g" style="width:19.9%"></i></div><span class="v">9,900원</span></div>
     <div class="bar-row"><span>이 상품 코디 교환권</span><div class="t"><i class="s1" style="width:19.9%"></i></div><span class="v">9,900원</span></div>
@@ -560,7 +534,7 @@
     <div class="card hl"><h4>해석</h4>
       <ul class="lines">
         <li>이 상품은 확정 선택형</li>
-        <li>확정형은 확률형 1회 이상으로 책정 <span class="tag t-guess">추측</span></li>
+        <li>확정형은 확률형 1회 이상으로 책정</li>
         <li>코디는 참고가와 같은 9,900원</li>
         <li>홈 슬롯은 참고 가격이 없음</li>
       </ul></div>
@@ -593,9 +567,8 @@
   </div>
 </section>
 
-<!-- ===== 7. SCHEDULE ===== -->
 <section id="schedule">
-  <h2>7. 판매·제작 일정 <span class="tag t-assume">가정</span></h2>
+  <h2>7. 판매·제작 일정</h2>
   <p class="sub">투표 전에 후보 컨셉을 먼저 준비합니다.</p>
 
   <div class="gantt">
@@ -634,9 +607,8 @@
   </div>
 </section>
 
-<!-- ===== 8. RULES ===== -->
 <section id="rules">
-  <h2>8. 세부 규칙과 예외 처리 <span class="tag t-assume">가정</span></h2>
+  <h2>8. 세부 규칙과 예외 처리</h2>
   <p class="sub">실제 정책은 확인하지 못했습니다. 기획 규칙입니다.</p>
   <div class="grid3">
     <div class="card"><h4>교환권 사용</h4>
@@ -671,10 +643,9 @@
   </div>
 </section>
 
-<!-- ===== 9. VOTE ===== -->
 <section id="why">
   <h2>9. 설계 결정과 이유</h2>
-  <p class="sub">면접에서 물어볼 만한 결정을 모았습니다.</p>
+  <p class="sub">기획하면서 고민한 결정과 그 이유입니다.</p>
   <div class="why">
     <div class="why-row"><b>교환권 방식</b><span>선택 시점을 사용 순간으로 옮겨 컨셉을 살림</span></div>
     <div class="why-row"><b>슬롯별 교환권 4종</b><span>슬롯마다 가격 차이를 두기 쉬움</span></div>
@@ -692,7 +663,6 @@
   </div>
 </section>
 
-<!-- ===== 10. VOTE ===== -->
 <section id="vote">
   <h2>10. 투표와 제작자 연동</h2>
   <div class="vote">
@@ -710,17 +680,16 @@
     <div class="card guess"><div class="label">제안</div>
       <ul class="lines"><li>시즌 테마도 투표로 선정</li><li>수익 배분은 향후 과제</li><li>보상 금액은 추후 협의</li></ul></div>
   </div>
-  <h3>크레딧 대상 <span class="tag t-assume">가정</span></h3>
+  <h3>크레딧 대상</h3>
   <ul class="lines">
     <li>한 무드만 해당하면 그 파츠에 표기</li>
     <li>세 무드를 아우르면 테마 전체에 표기</li>
   </ul>
 </section>
 
-<!-- ===== 10. KPI ===== -->
 <section id="kpi">
   <h2>11. 성공 지표 (KPI)</h2>
-  <p class="sub">기준 수치는 모두 가정입니다. 실제 값으로 조정합니다. <span class="tag t-assume">가정</span></p>
+  <p class="sub">기준 수치는 모두 가정입니다. 실제 값으로 조정합니다.</p>
   <div class="grid5">
     <div class="card"><div class="label">가설 1</div><h4>홈 연동이 통한다</h4><p><b>지표</b> 슬롯별 구매율</p><p><b>기준</b> 홈 평균이 캐릭터 평균의 60% 이상</p></div>
     <div class="card"><div class="label">가설 2</div><h4>번들이 매력적</h4><p><b>지표</b> 번들 비중, 객단가</p><p><b>기준</b> 번들 비중 40%, 객단가 15,000원 이상</p></div>
@@ -728,7 +697,7 @@
     <div class="card"><div class="label">가설 4</div><h4>거래가 활발</h4><p><b>지표</b> 시세, 거래량</p><p><b>기준</b> 구매분의 10% 이상 거래, 시세 변동 ±30% 이내</p></div>
     <div class="card"><div class="label">가설 5</div><h4>투표가 참여 유도</h4><p><b>지표</b> 일간 구매 추이</p><p><b>기준</b> 6주 평균이 첫 주의 50% 이상</p></div>
   </div>
-  <h3>총괄 지표 <span class="tag t-assume">가정</span></h3>
+  <h3>총괄 지표</h3>
   <ul class="lines">
     <li>전체 구매율 5% 이상 (기준안)</li>
     <li>구매자당 지출 15,000원 이상</li>
@@ -742,9 +711,8 @@
   </div>
 </section>
 
-<!-- ===== 12. REVENUE ===== -->
 <section id="revenue">
-  <h2>12. 매출 시나리오 <span class="tag t-assume">가정</span></h2>
+  <h2>12. 매출 시나리오</h2>
   <p class="sub">이용자 1만 명당 개략 매출입니다.</p>
   <div class="note">
     <div>매출 = 이용자 수 × 구매율 × 구매자당 지출</div>
@@ -766,7 +734,7 @@
       <ul class="lines"><li>구매율 8% (800명)</li><li>번들 비중 50%</li><li>구매자당 16,225원</li></ul></div>
   </div>
 
-  <h3>읽는 법</h3>
+  <h3>참고</h3>
   <ul class="lines">
     <li>구매율은 근거 없는 가정입니다</li>
     <li>실제 활성 이용자 수로 환산해야 합니다</li>
@@ -776,10 +744,9 @@
   </ul>
 </section>
 
-<!-- ===== 13. RISK ===== -->
 <section id="risk">
   <h2>13. 리스크와 대응</h2>
-  <p class="sub">위치는 기획자 판단입니다 <span class="tag t-assume">가정</span></p>
+  <p class="sub">위치는 기획자 판단입니다</p>
   <div class="rm">
     <div class="ax"></div><div class="ax">가능성 낮음</div><div class="ax">가능성 중간</div><div class="ax">가능성 높음</div>
     <div class="ax">영향 큼</div>
@@ -807,7 +774,6 @@
   </div>
 </section>
 
-<!-- ===== 12. ASSUMPTIONS ===== -->
 <section id="assume">
   <h2>14. 가정과 한계</h2>
   <div class="grid2">
@@ -833,7 +799,6 @@
   </div>
 </section>
 
-<!-- ===== 13. SOURCES ===== -->
 <section id="sources">
   <h2>15. 출처</h2>
   <p class="sub">확인 시점: 2026-11-19</p>

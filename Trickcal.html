@@ -4,7 +4,6 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jua&family=IBM+Plex+Sans+KR:wght@400;500;700&family=IBM+Plex+Mono:wght@500&display=swap">
 <style>
-/* Layout: 단일 컬럼 리포트. 히어로에 만져볼 수 있는 볼 하나, 본문은 핵심 요소는 길게, 보조 요소는 짧게 */
 :root{
   --bg:#F5F6FB;
   --surface:#FFFFFF;
@@ -47,7 +46,6 @@ section > p{max-width:65ch}
 a{color:var(--mint);text-underline-offset:3px}
 a:focus-visible,svg:focus-visible{outline:2px solid var(--cheek);outline-offset:3px;border-radius:6px}
 
-/* Hero */
 .hero{display:grid;grid-template-columns:1fr 1.1fr;gap:28px;align-items:center}
 .hero-text{display:flex;flex-direction:column;gap:14px;min-width:0}
 .lede{font-size:1.05rem;color:var(--muted);max-width:44ch}
@@ -60,19 +58,16 @@ a:focus-visible,svg:focus-visible{outline:2px solid var(--cheek);outline-offset:
 .note{background:var(--cheek-soft);border-radius:12px;padding:12px 16px;max-width:65ch}
 .note b{display:block;font-family:var(--display);font-weight:400;color:var(--cheek);margin-bottom:2px}
 
-/* Main elements */
 .main-items{display:flex;flex-direction:column;gap:24px;border-left:2px solid var(--cheek-soft);padding-left:20px}
 .main-items article{display:flex;flex-direction:column;gap:6px;max-width:64ch}
 .main-items h3{color:var(--cheek)}
 
-/* Minor elements */
 .minor{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
 .minor li{display:grid;grid-template-columns:120px 1fr;gap:16px;padding-block:14px;border-bottom:1px solid var(--line)}
 .minor b{font-family:var(--display);font-weight:400;font-size:1.05rem;color:var(--mint)}
 .minor span{min-width:0;font-size:.95rem}
 @media (max-width:620px){.minor li{grid-template-columns:1fr;gap:4px}}
 
-/* Loop */
 .loop{list-style:none;margin:0;padding:0;display:flex;flex-direction:column}
 .loop li{display:grid;grid-template-columns:36px 1fr;gap:14px;align-items:start;padding-bottom:18px;position:relative}
 .loop li::before{content:"";position:absolute;left:17px;top:34px;bottom:0;width:2px;background:var(--line)}
@@ -83,7 +78,6 @@ a:focus-visible,svg:focus-visible{outline:2px solid var(--cheek);outline-offset:
 .return{display:flex;align-items:center;gap:10px;font-size:.9rem;color:var(--mint);background:var(--mint-soft);border-radius:10px;padding:10px 14px}
 .return svg{flex:none}
 
-/* Wrap-up */
 .two{display:grid;grid-template-columns:1fr 1fr;gap:16px}
 .panel{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:20px;display:flex;flex-direction:column;gap:12px;min-width:0}
 .panel ul{margin:0;padding-left:1.1em;display:flex;flex-direction:column;gap:10px}
