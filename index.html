@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>김예찬 — 포트폴리오</title>
+<title>김예찬 | 포트폴리오</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
@@ -260,6 +260,53 @@
     margin-top:1px;
   }
 
+  /* ---------- portfolio items ---------- */
+  .section-label{
+    margin:34px 2px 2px;
+    font-family:var(--mono);
+    font-size:12px;
+    color:var(--text-muted);
+    letter-spacing:0.08em;
+  }
+  .panel-header .cat{
+    font-family:var(--mono);
+    font-size:12.5px;
+    color:var(--accent);
+    flex:none;
+  }
+  .item-list{
+    list-style:none;
+    margin:0; padding:0;
+    display:grid; gap:10px;
+  }
+  .item{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:14px;
+    padding:12px 14px;
+    border:1px solid var(--border);
+    border-radius:8px;
+    background:#1f1f22;
+  }
+  .item-title{ display:block; font-size:14.5px; font-weight:600; }
+  .item-desc{ display:block; font-size:13px; color:var(--text-muted); margin-top:2px; }
+  .link-btn{
+    flex:none;
+    font-family:var(--mono);
+    font-size:12.5px;
+    color:var(--accent);
+    text-decoration:none;
+    border:1px solid rgba(232,163,61,0.4);
+    border-radius:6px;
+    padding:4px 10px;
+    white-space:nowrap;
+    transition:background 0.2s ease;
+  }
+  a.link-btn:hover{ background:var(--accent-soft); }
+  a.link-btn:focus-visible{ outline:2px solid var(--accent); outline-offset:2px; }
+  .link-btn.pending{ color:var(--text-muted); border-color:var(--border); border-style:dashed; }
+
   /* ---------- contact ---------- */
   .contact-line{
     display:flex;
@@ -335,12 +382,134 @@
     </div>
   </div>
 
-  <div class="panels">
+  <p class="section-label">PORTFOLIO</p>
+  <div class="panels" style="margin-top:12px">
+
+    <section class="panel" id="panel-study">
+      <button class="panel-header" aria-expanded="true" aria-controls="body-study">
+        <span class="fold">▾</span>
+        <span class="cat">[공부]</span>
+        <span class="title">공부 기록</span>
+      </button>
+      <div class="panel-body" id="body-study">
+        <ul class="item-list">
+          <li class="item">
+            <div><span class="item-title">개념 정리 노트</span><span class="item-desc">R&amp;D, PARA와 Johnny.Decimal, 크론잡</span></div>
+            <a class="link-btn" href="study/2026-12-11_study-notes.html" target="_blank" rel="noopener">[링크]</a>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="panel" id="panel-event">
+      <button class="panel-header" aria-expanded="true" aria-controls="body-event">
+        <span class="fold">▾</span>
+        <span class="cat">[이벤트 기획]</span>
+        <span class="title">이벤트 만들기</span>
+      </button>
+      <div class="panel-body" id="body-event">
+        <ul class="item-list">
+          <li class="item">
+            <div><span class="item-title">메이플 키우기 × 트렌드 코리아 2026</span><span class="item-desc">'근본이즘' 키워드로 만든 4주 이벤트 기획서</span></div>
+            <a class="link-btn" href="event_plan.html" target="_blank" rel="noopener">[링크]</a>
+          </li>
+          <li class="item">
+            <div><span class="item-title">메이플스토리 윈터 셀렉션 교환권</span><span class="item-desc">인앱 상품 기획서</span></div>
+            <a class="link-btn" href="2026-11-19_Maple_WinterSelection_Voucher_Plan.html" target="_blank" rel="noopener">[링크]</a>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="panel" id="panel-play">
+      <button class="panel-header" aria-expanded="true" aria-controls="body-play">
+        <span class="fold">▾</span>
+        <span class="cat">[게임 플레이]</span>
+        <span class="title">게임 플레이 이력</span>
+      </button>
+      <div class="panel-body" id="body-play">
+        <ul class="item-list">
+          <li class="item">
+            <div><span class="item-title">모바일 게임 플레이 기록</span><span class="item-desc">매출 상위 게임 13종을 직접 플레이하고 정리</span></div>
+            <a class="link-btn" href="play/2026-12-11_game-play-history.html" target="_blank" rel="noopener">[링크]</a>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="panel" id="panel-data">
+      <button class="panel-header" aria-expanded="true" aria-controls="body-data">
+        <span class="fold">▾</span>
+        <span class="cat">[데이터 분석]</span>
+        <span class="title">자료를 보고 분석</span>
+      </button>
+      <div class="panel-body" id="body-data">
+        <ul class="item-list">
+          <li class="item">
+            <div><span class="item-title">국내 모바일 게임 매출 순위 분석</span><span class="item-desc">모바일인덱스 순위 3개 시점 비교 (2026.9.3 ~ 10.1)</span></div>
+            <a class="link-btn" href="data/2026-12-11_mobile-sales-ranking.html" target="_blank" rel="noopener">[링크]</a>
+          </li>
+          <li class="item">
+            <div><span class="item-title">분석 대상 게임 선정</span><span class="item-desc">순위 변화로 분석할 게임 6종 고르기 (2026.10.29)</span></div>
+            <a class="link-btn" href="data/2026-12-11_analysis-target-selection.html" target="_blank" rel="noopener">[링크]</a>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="panel" id="panel-analysis">
+      <button class="panel-header" aria-expanded="true" aria-controls="body-analysis">
+        <span class="fold">▾</span>
+        <span class="cat">[게임 분석]</span>
+        <span class="title">게임 분석</span>
+      </button>
+      <div class="panel-body" id="body-analysis">
+        <ul class="item-list">
+          <li class="item">
+            <div><span class="item-title">트릭컬 리바이브</span><span class="item-desc">볼따구 교감 시스템 분석</span></div>
+            <a class="link-btn" href="Trickcal.html" target="_blank" rel="noopener">[링크]</a>
+          </li>
+          <li class="item">
+            <div><span class="item-title">운빨존많겜 과금 분석</span><span class="item-desc">상품 구성과 과금 동선, 과금 아이디어 8개</span></div>
+            <a class="link-btn" href="analysis/2026-12-11_lucky-defense-bm.html" target="_blank" rel="noopener">[링크]</a>
+          </li>
+          <li class="item">
+            <div><span class="item-title">승리의 여신: 니케</span><span class="item-desc">매출 순위 상승 원인</span></div>
+            <a class="link-btn" href="2026-11-05_NIKKE_Report.html" target="_blank" rel="noopener">[링크]</a>
+          </li>
+          <li class="item">
+            <div><span class="item-title">소드 X 스태프: 화산귀환 콜라보</span><span class="item-desc">콜라보 이벤트 분석</span></div>
+            <a class="link-btn" href="2026-11-18_SwordXStaff_HwasanReturn_Collab_Analysis.html" target="_blank" rel="noopener">[링크]</a>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="panel" id="panel-game">
+      <button class="panel-header" aria-expanded="true" aria-controls="body-game">
+        <span class="fold">▾</span>
+        <span class="cat">[마녀의 계약서]</span>
+        <span class="title">간단한 게임</span>
+      </button>
+      <div class="panel-body" id="body-game">
+        <ul class="item-list">
+          <li class="item">
+            <div><span class="item-title">마녀의 계약서</span><span class="item-desc">3분을 버티고 보스를 잡는 2D 로그라이트 생존 웹게임</span></div>
+            <a class="link-btn" href="game/the-witchs-contract.html" target="_blank" rel="noopener">[링크]</a>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+  </div>
+
+  <p class="section-label">PROFILE</p>
+  <div class="panels" style="margin-top:12px">
 
     <section class="panel" id="panel-project">
       <button class="panel-header" aria-expanded="true" aria-controls="body-project">
         <span class="fold">▾</span>
-        <span class="title">프로젝트 — 3D게임엔진</span>
+        <span class="title">프로젝트 · 3D게임엔진</span>
         <span class="sub">2026.03 – 2026.06</span>
       </button>
       <div class="panel-body" id="body-project">

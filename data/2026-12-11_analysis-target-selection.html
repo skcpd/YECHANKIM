@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>분석 대상 게임 선정 | 김예찬</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#1a1a1c;--panel:#232326;--head:#2a2a2e;--border:#38383c;--text:#e6e6e9;--muted:#93939a;--accent:#e8a33d;--green:#6fcf97;
+--mono:'JetBrains Mono',ui-monospace,monospace;--sans:'IBM Plex Sans KR',-apple-system,sans-serif;}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font-family:var(--sans);line-height:1.7;-webkit-font-smoothing:antialiased}
+.wrap{max-width:860px;margin:0 auto;padding:28px 16px 80px}
+.back{display:inline-block;font-family:var(--mono);font-size:13px;color:var(--muted);text-decoration:none;margin-bottom:22px}
+.back:hover{color:var(--accent)}
+.doc{background:var(--panel);border:1px solid var(--border);border-radius:10px;padding:30px 28px}
+.cat{font-family:var(--mono);font-size:12px;color:var(--accent);margin:0 0 6px}
+h1{font-size:clamp(24px,4.5vw,32px);line-height:1.3;margin:0 0 18px}
+h2{font-size:21px;margin:38px 0 12px;padding-top:14px;border-top:1px solid var(--border)}
+h3{font-size:17px;margin:26px 0 8px;color:var(--accent)}
+h4{font-size:15px;margin:20px 0 6px}
+p,li{font-size:15px}
+a{color:var(--accent)}
+strong{color:#fff}
+hr{border:none;border-top:1px dashed var(--border);margin:28px 0}
+blockquote{margin:14px 0;padding:10px 16px;border-left:3px solid var(--accent);background:rgba(232,163,61,.08);border-radius:0 6px 6px 0}
+code{font-family:var(--mono);font-size:13px;background:#1c1c1f;padding:1px 6px;border-radius:4px}
+pre{background:#1c1c1f;border:1px solid var(--border);border-radius:8px;padding:14px;overflow-x:auto}
+pre code{padding:0;background:none}
+.tw{overflow-x:auto;margin:12px 0}
+table{border-collapse:collapse;font-size:14px;min-width:100%}
+th,td{border:1px solid var(--border);padding:7px 10px;text-align:left;vertical-align:top}
+th{background:var(--head);white-space:nowrap}
+td.r,th.r{text-align:right;white-space:nowrap}
+.box{color:var(--muted)}
+footer{margin-top:30px;text-align:center;font-family:var(--mono);font-size:11.5px;color:var(--muted)}
+@media (max-width:520px){.doc{padding:22px 16px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<a class="back" href="../index.html">&larr; 포트폴리오로 돌아가기</a>
+<article class="doc">
+<p class="cat">[데이터 분석]</p>
+<h1>분석 대상 게임 선정 (2026.10.29)</h1>
+<ul>
+<li>근거 자료: 모바일인덱스 실시간 매출 순위 직접 기록 (9/3, 10/1, 10/29)
+</li>
+<li>비교 시점: 9/17 · 10/1 · 10/29 (9/3 기록은 순위 표에 배급사·세부 정보가 비어 있어 9/17 스냅샷부터 추이 비교에 사용)
+</li>
+<li>순위 표기: 구글 / 앱스토어 순
+</li></ul>
+<h2>선정 기준</h2>
+<ol>
+<li><strong>최근 순위가 높음</strong>: 10/29 기준 양 스토어 상위권(구글·앱 중 적어도 한쪽 TOP 10 이상)
+</li>
+<li><strong>변화가 뚜렷함</strong>: 신규 진입, 급상승, 급하락 등 "왜?"를 물을 거리가 있음
+</li>
+<li><strong>양 스토어 동시 진입</strong>: 한쪽 스토어 편중이 아닌지 비교 가능
+</li>
+<li><strong>장르 분산</strong>: 같은 장르만 몰리지 않도록 서로 다른 유형을 섞음
+</li></ol>
+<h2>선정 게임 (6종)</h2>
+<div class="tw"><table><thead><tr><th>구분</th><th>게임</th><th>배급사</th><th>9/17</th><th>10/1</th><th>10/29</th><th>선정 이유 요약</th></tr></thead><tbody><tr><td>신작</td><td>도깨비의세계</td><td>Kakao Games</td><td>-</td><td>-</td><td>1 / 2</td><td>10/1에 없던 신작이 양 스토어 최상위로 진입</td></tr><tr><td>최상위 유지</td><td>WOS: 화이트아웃 서바이벌</td><td>Century Games</td><td>4 / 7</td><td>4 / 8</td><td>3 / 1</td><td>3개 시점 내내 상위권, 10/29 앱스토어 1위</td></tr><tr><td>상승</td><td>킹샷:Kingshot</td><td>Century Games</td><td>5 / 10</td><td>7 / 16</td><td>4 / 8</td><td>10/1 대비 양 스토어 동반 상승</td></tr><tr><td>상승</td><td>가십하버: 합성 &amp; 스토리 게임</td><td>Microfun Limited</td><td>9 / 6</td><td>11 / 12</td><td>5 / 3</td><td>합성·스토리 장르가 상위권으로 올라옴</td></tr><tr><td>급상승</td><td>탑 로드</td><td>GAME SPARK</td><td>35 / 24</td><td>29 / 27</td><td>15 / 14</td><td>하위권에서 TOP 15 안으로 진입</td></tr><tr><td>하락</td><td>이클립스: 더 어웨이크닝</td><td>Smilegate</td><td>1 / 1</td><td>2 / 9</td><td>10 / 10</td><td>신작 1위 이후 하락, 수명 곡선 비교용</td></tr></tbody></table></div>
+<h2>게임별 선정 이유</h2>
+<h3>1. 도깨비의세계 (Kakao Games)</h3>
+<ul>
+<li>10/1 기록에는 없던 게임이 10/29에 구글 1위 · 앱스토어 2위로 등장함. 이번 자료에서 가장 큰 변화.
+</li>
+<li>신작 초반 매출이 이렇게 높은 이유(마케팅, BM, 장르, IP)를 확인할 가치가 있음.
+</li>
+<li>같은 배급사의 오딘: 발할라 라이징(구글 16 · 앱 27)과 비교하면 Kakao Games의 라인업 구조도 볼 수 있음.
+</li>
+<li>확인할 점: 이 순위가 출시 직후의 일시적 급등인지, 이클립스처럼 빠르게 내려갈지.
+</li></ul>
+<h3>2. WOS: 화이트아웃 서바이벌 (Century Games)</h3>
+<ul>
+<li>9/17 이후 세 시점 모두 구글 3~4위를 유지했고, 10/29에는 앱스토어 1위까지 올라감.
+</li>
+<li>순위가 흔들리지 않는 게임이라 장기 운영 모델(라이브 서비스, 이벤트 주기)을 분석하기 좋음.
+</li>
+<li>도깨비의세계와 달리 "신작이 아니어도 1위가 가능한" 사례.
+</li></ul>
+<h3>3. 킹샷:Kingshot (Century Games)</h3>
+<ul>
+<li>구글 7→4위, 앱스토어 16→8위로 10/1 대비 양 스토어에서 함께 올랐음.
+</li>
+<li>WOS와 같은 배급사이므로, 같은 회사의 비슷한 게임이 어떻게 공존하는지 비교 가능.
+</li>
+<li>WOS와 한 묶음으로 분석하면 Century Games 전략(WOS·킹샷·테이스티 트레블·Top Force·로드러쉬로 구글 TOP 42에 5종)을 설명할 수 있음.
+</li></ul>
+<h3>4. 가십하버: 합성 &amp; 스토리 게임 (Microfun Limited)</h3>
+<ul>
+<li>구글 11→5위, 앱스토어 12→3위로 크게 상승. 9/17에도 9 / 6위로 꾸준히 상위권.
+</li>
+<li>씨사이드 익스케이프, 핫레스토랑 등 같은 배급사 합성·스토리 라인업이 함께 있어 장르 단위 분석이 가능.
+</li>
+<li>RPG·전략 중심 상위권에서 캐주얼 장르가 3위까지 올라온 점이 눈에 띔.
+</li></ul>
+<h3>5. 탑 로드 (GAME SPARK)</h3>
+<ul>
+<li>구글 29→15위, 앱스토어 27→14위로 양 스토어에서 같은 폭으로 상승. 이번 자료에서 가장 눈에 띄는 급상승 사례.
+</li>
+<li>9/17에는 구글 35위·앱 24위였으므로 한 달 반 동안 꾸준히 올라온 흐름.
+</li>
+<li>같이 오른 협타디: 협동 타워 디펜스(구글 30→17 · 앱 26→15)와 함께 "중소 규모 캐주얼/미드코어 게임의 상승 요인"을 볼 수 있음.
+</li></ul>
+<h3>6. 이클립스: 더 어웨이크닝 (Smilegate)</h3>
+<ul>
+<li>9/17에 양 스토어 1위였으나 10/1에 구글 2 · 앱 9위, 10/29에 양쪽 10위로 하락.
+</li>
+<li>도깨비의세계와 대비되는 사례로, 신작 매출 곡선이 어떻게 식는지 확인할 수 있음.
+</li>
+<li>Smilegate는 구글 21위에 카오스 제로 나이트메어(신규)도 올렸으므로 후속 라인업 전략도 같이 볼 수 있음.
+</li></ul>
+<h2>제외했지만 후보로 남긴 게임</h2>
+<div class="tw"><table><thead><tr><th>게임</th><th>제외 이유</th><th>다음에 볼 만한 점</th></tr></thead><tbody><tr><td>제우스: 오만의 신 (Com2uS)</td><td>순위는 높지만(구글 2 · 앱 4) 변화가 적음</td><td>도깨비의세계와 비교할 장기 상위 유지 사례</td></tr><tr><td>협타디: 협동 타워 디펜스</td><td>탑 로드와 상승 패턴이 겹침</td><td>탑 로드 분석 시 함께 비교</td></tr><tr><td>탕탕에이스 (Gorilla)</td><td>10/29 신규 관찰이지만 구글 41위로 스토어 간 차이가 큼</td><td>앱스토어 19위 vs 구글 41위 격차 원인</td></tr><tr><td>명조:워더링 웨이브 (KURO)</td><td>10/1 앱스토어 1위였다가 10/29 앱스토어 29위 밖, 구글은 14위</td><td>앱스토어 이탈 원인(이벤트 종료 여부 등)</td></tr><tr><td>컴투스프로야구V26 (Com2uS)</td><td>앱스토어 5위지만 구글은 31위로 스토어 편중이 큼</td><td>스포츠 장르의 앱스토어 강세</td></tr></tbody></table></div>
+<h2>자료 한계</h2>
+<ul>
+<li>모든 순위는 스크린샷을 수기로 정리한 것이어서 오기가 있을 수 있음.
+</li>
+<li>10/29 캡처에는 순위 종류 표시가 없어 이전 기록과 같은 매출 순위로 보고 비교했음. 매출 순위가 아니라면 해석이 달라짐.
+</li>
+<li>순위는 상대적 위치일 뿐 실제 매출액이 아니므로, 매출 규모는 별도 자료가 필요함.
+</li>
+<li>9/3 기록은 구글/앱스토어 구성이 이후 기록과 달라 추이 비교에서 제외했음.
+</li></ul>
+<h2>다음 단계</h2>
+<ul>
+<li><span class="box">☐</span> 6종 각각의 장르, 과금 모델(BM), 출시일, 핵심 콘텐츠 조사
+</li>
+<li><span class="box">☐</span> 도깨비의세계 vs 이클립스 신작 곡선 비교
+</li>
+<li><span class="box">☐</span> WOS · 킹샷 Century Games 포트폴리오 비교
+</li></ul>
+</article>
+<footer>&copy; 2026 김예찬</footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>운빨존많겜 과금 분석 | 김예찬</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#1a1a1c;--panel:#232326;--head:#2a2a2e;--border:#38383c;--text:#e6e6e9;--muted:#93939a;--accent:#e8a33d;--green:#6fcf97;
+--mono:'JetBrains Mono',ui-monospace,monospace;--sans:'IBM Plex Sans KR',-apple-system,sans-serif;}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font-family:var(--sans);line-height:1.7;-webkit-font-smoothing:antialiased}
+.wrap{max-width:860px;margin:0 auto;padding:28px 16px 80px}
+.back{display:inline-block;font-family:var(--mono);font-size:13px;color:var(--muted);text-decoration:none;margin-bottom:22px}
+.back:hover{color:var(--accent)}
+.doc{background:var(--panel);border:1px solid var(--border);border-radius:10px;padding:30px 28px}
+.cat{font-family:var(--mono);font-size:12px;color:var(--accent);margin:0 0 6px}
+h1{font-size:clamp(24px,4.5vw,32px);line-height:1.3;margin:0 0 18px}
+h2{font-size:21px;margin:38px 0 12px;padding-top:14px;border-top:1px solid var(--border)}
+h3{font-size:17px;margin:26px 0 8px;color:var(--accent)}
+h4{font-size:15px;margin:20px 0 6px}
+p,li{font-size:15px}
+a{color:var(--accent)}
+strong{color:#fff}
+hr{border:none;border-top:1px dashed var(--border);margin:28px 0}
+blockquote{margin:14px 0;padding:10px 16px;border-left:3px solid var(--accent);background:rgba(232,163,61,.08);border-radius:0 6px 6px 0}
+code{font-family:var(--mono);font-size:13px;background:#1c1c1f;padding:1px 6px;border-radius:4px}
+pre{background:#1c1c1f;border:1px solid var(--border);border-radius:8px;padding:14px;overflow-x:auto}
+pre code{padding:0;background:none}
+.tw{overflow-x:auto;margin:12px 0}
+table{border-collapse:collapse;font-size:14px;min-width:100%}
+th,td{border:1px solid var(--border);padding:7px 10px;text-align:left;vertical-align:top}
+th{background:var(--head);white-space:nowrap}
+td.r,th.r{text-align:right;white-space:nowrap}
+.box{color:var(--muted)}
+footer{margin-top:30px;text-align:center;font-family:var(--mono);font-size:11.5px;color:var(--muted)}
+@media (max-width:520px){.doc{padding:22px 16px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<a class="back" href="../index.html">&larr; 포트폴리오로 돌아가기</a>
+<article class="doc">
+<p class="cat">[게임 분석]</p>
+<h1>운빨존많겜 과금 분석</h1>
+<ul>
+<li>대상: 운빨존많겜 (111%), 캐주얼 타워 디펜스, 유닛 소환·합성이 운에 좌우되는 구조
+</li>
+<li>순위: 10/29 구글 11위 · 앱스토어 6위 (9/3 구글 15 · 앱 7 → 9/17 구글 11 · 앱 5 → 10/1 구글 10 · 앱 7 → 10/29 구글 11 · 앱 6)
+</li>
+<li>자료 출처: 앱스토어 상품 목록(가격, 10/29 재확인), 센서타워, 나무위키, 디시 마이너 갤러리 공략. 아래 "확인 수준" 표기 참고
+</li></ul>
+<blockquote>확인 수준: (확인) = 앱스토어 페이지에서 가격 직접 확인 / (커뮤니티) = 커뮤니티·위키 서술, 가격 미확인 / (추정) = 내 추정 또는 아이디어</blockquote>
+<hr>
+<h2>Part 1. 어떤 과금이 있는가</h2>
+<h3>1-1. 직접 결제 상품 (앱스토어 표시 가격 (확인))</h3>
+<div class="tw"><table><thead><tr><th>상품</th><th class="r">가격</th><th>유형</th></tr></thead><tbody><tr><td>VIP Package</td><td class="r">6,600원</td><td>기간제 혜택 패키지</td></tr><tr><td>VVIP Package</td><td class="r">17,000원</td><td>기간제 혜택 패키지 (2배속·광고 제거 포함 (커뮤니티))</td></tr><tr><td>Wave Pass</td><td class="r">12,000원</td><td>패스 (웨이브 진행도 연동으로 추정 (추정))</td></tr><tr><td>Starter Package 1</td><td class="r">6,600원</td><td>신규 유저용 첫 구매 패키지</td></tr><tr><td>Upgrade Trigger Package</td><td class="r">33,000원</td><td>육성 패키지 (3단계 중 최고가)</td></tr><tr><td>Upgrade Trigger Package 2</td><td class="r">6,600원</td><td>육성 패키지</td></tr><tr><td>Upgrade Trigger Package 3</td><td class="r">19,000원</td><td>육성 패키지</td></tr><tr><td>Wave Trigger Package 1</td><td class="r">19,000원</td><td>진행도(웨이브) 도달 시 노출되는 패키지로 추정 (추정)</td></tr><tr><td>Treasure Open Pack</td><td class="r">33,000원</td><td>보물(유물) 관련 패키지로 추정 (추정)</td></tr><tr><td>Halloween Event Package 1</td><td class="r">9,900원</td><td>시즌 한정 이벤트 패키지</td></tr></tbody></table></div>
+<ul>
+<li>가격대가 <strong>6,600 / 9,900 / 12,000 / 17,000 / 19,000 / 33,000원</strong>으로 나뉘어 있고, 최고가가 33,000원. 10만원 단위 상품은 이 목록에 없음.
+</li>
+<li>"Trigger"가 붙은 상품은 이름으로 볼 때 특정 시점(업그레이드, 웨이브 도달)에 노출되는 <strong>트리거형 패키지</strong>로 보임 (추정). 실제 노출 조건은 확인하지 못했음.
+</li>
+<li>목록은 앱스토어 페이지에 표시된 것만이며, 사냥 패스 등 일부 상품은 보이지 않아 전체 목록이 아닐 수 있음.
+</li>
+<li>10/29 앱스토어 페이지 재확인 결과: 위 10개 상품과 가격이 모두 동일함 (확인). 가격 분포는 6,600원 3개 · 9,900원 1개 · 12,000원 1개 · 17,000원 1개 · 19,000원 2개 · 33,000원 2개.
+</li>
+<li>앱스토어 평점 4.5(8만 건 이상), 카테고리 캐주얼(전략 차트 7위 표시), 유료 아이템에 확률형 포함 고지 (확인).
+</li>
+<li>시장 규모: 센서타워는 출시 약 2개월 시점(2024.7월 말)에 누적 다운로드 약 300만 · 누적 매출 약 2,000만 달러(추정)로 집계. 현재 수치가 아니므로 참고용 (커뮤니티).
+</li></ul>
+<h3>1-2. 패스·구독형 ((커뮤니티))</h3>
+<ul>
+<li><strong>사냥 패스</strong>: 커뮤니티에서 과금 효율이 "압도적"이라고 평가. 소과금 추천 1순위.
+</li>
+<li><strong>VVIP 배지</strong>: 2배속 + 광고 제거. 협동(2인) 플레이에서 둘 다 VVIP면 각자 배속을 켜고 끌 수 있음.
+</li>
+<li><strong>에너지 3배수</strong>: 위키에서 권장하는 정도로만 언급되고 정확한 내용은 확인하지 못함.
+</li>
+<li>위키가 권장하는 소과금 조합 = <strong>사냥 패스 + VVIP</strong>. 다시 말해 유저가 가장 많이 사는 것이 "시간 절약 + 편의" 상품.
+</li>
+<li>디시 갤러리 글에서 VVIP를 하루 약 600원 수준으로 계산하고, 구글 플레이패스 구독으로 6천원대에 살 수 있다는 언급이 있음 (커뮤니티). 앱스토어 가격(17,000원)과 차이가 나므로 스토어·구독 방식별 가격은 확인 필요.
+</li></ul>
+<h3>1-3. 뽑기(가챠) 계열 ((커뮤니티))</h3>
+<p>재화(다이아·코인·룬 스톤 등)를 써서 무작위로 얻는 구조. 직접 결제 상품이 아니라 <strong>패키지·다이아가 소모되는 출구</strong>.</p>
+<div class="tw"><table><thead><tr><th>뽑기</th><th>설명</th></tr></thead><tbody><tr><td>영웅 모집</td><td>일반 모집 + 10배 모집</td></tr><tr><td>행운석 도박</td><td>행운석(골렘 처치로 획득)으로 영웅 재료를 얻음</td></tr><tr><td>펫 뽑기</td><td>펫 획득·성장</td></tr><tr><td>룬 뽑기</td><td>룬 스톤 소모. 능력치 강화 아이템</td></tr><tr><td>블롭 피규어 등</td><td>수집·꾸미기 성격</td></tr></tbody></table></div>
+<ul>
+<li>게임 자체가 "운빨"이라 <strong>게임 플레이(합성 확률)와 뽑기(성장 확률)에서 이중으로 운</strong>이 작용함 (추정).
+</li></ul>
+<h3>1-4. 재화·소비 목적 ((커뮤니티))</h3>
+<ul>
+<li><strong>다이아</strong>: 유료 재화. 이벤트·길드 콘텐츠·도전 모드 상점에서 주로 쓰이고 무료 수급처가 적다는 유저 의견 (커뮤니티)(2025년 글). 신화 영웅 최초 획득에 다이아 3,000개가 든다는 공략도 있으나 현재 패치 기준은 미확인. 프로필 획득 등에도 사용. 다이아수저 프로필은 <strong>다이아 10만 개 소비</strong>가 조건.
+</li>
+<li><strong>골드</strong>: 소비왕 프로필은 <strong>1,000만 골드 소비</strong>가 조건. (골드 가격이 아니라 소비 누적 조건)
+</li>
+<li>→ <strong>프로필·칭호가 "소비 누적량"을 과시하는 장치</strong>로 쓰이고 있음.
+</li></ul>
+<h3>1-5. 광고 ((커뮤니티))</h3>
+<ul>
+<li>광고 시청 보상이 하루 최대 약 16회 확정으로 계산됨.
+</li>
+<li>VVIP가 광고 제거를 제공하므로 <strong>"광고 시청 vs. 결제" 선택지</strong>가 존재.
+</li></ul>
+<h3>1-6. 이벤트·제휴 ((커뮤니티))</h3>
+<ul>
+<li>시즌 이벤트 패키지(할로윈, 사생대회 희망 패키지 6,600원 등): 구매 시 전용 프로필 지급.
+</li>
+<li>식품 콜라보(해태, 농심켈로그 등): 쿠폰으로 다이아·한정 스킨·프로필 지급. 오프라인 구매 → 게임 유입 경로.
+</li>
+<li>공식 쿠폰 코드: 다이아 약 300개 수준(무과금 보상).
+</li></ul>
+<h3>1-7. 과금 구조 한 줄 요약</h3>
+<blockquote><strong>저가 패키지(6,600원)로 진입 → 패스/VVIP로 편의 구매 → 중고가 패키지(17,000~33,000원)로 육성 → 프로필·칭호로 소비 과시</strong></blockquote>
+<h3>1-8. 알려진 이슈</h3>
+<ul>
+<li>2026년 2월 5일: 펫 뽑기·룬 뽑기에서 등급 내 특정 펫이 더 자주 선택되는 <strong>확률 편향 오류</strong>를 운영팀이 인정·사과. 보상은 인게임 재화 + 펫 선택 티켓. 과금 유저는 "재화 보상이라 부족하다"고 비판. 2월 12일 확률 재공개와 시뮬레이션 결과 공개를 약속.
+</li>
+<li>룬 시스템 악용 비인가 프로그램 사용자는 영구 제재 (언론 보도).
+</li>
+<li><strong>교훈</strong>: 확률형 요소가 핵심인 게임에서는 확률 신뢰도가 곧 과금 신뢰도.
+</li></ul>
+<hr>
+<h2>Part 2. 과금 아이디어</h2>
+<p>현재 구조를 바탕으로 한 <strong>내 제안</strong>입니다(추정). 검증된 것이 아니라 가설입니다.</p>
+<h3>아이디어 1. 협동 플레이 연동 과금 ("파트너 선물")</h3>
+<ul>
+<li>근거: 2인 협동이 핵심이고 VVIP는 둘 다 가지면 서로 편해지는 구조.
+</li>
+<li>내용: VVIP나 패스를 <strong>파트너에게 선물</strong>하거나 "함께 구매하면 둘 다 보너스" 형태로 판매.
+</li>
+<li>기대: 결제 1건이 2명에게 효과를 주고, 파트너를 데려오는 유입도 생김. 혼자 하는 유저의 결제 동기는 약해질 수 있음.
+</li></ul>
+<h3>아이디어 2. "아깝게 졌다" 순간 트리거 제안</h3>
+<ul>
+<li>근거: Trigger 패키지가 이미 있음 → 노출 시점을 더 정교화.
+</li>
+<li>내용: 보스전 직전 패배, 연속 패배 후 등 <strong>감정이 고조된 순간</strong>에 한정 패키지(1회·시간 제한)를 노출. 단, 과도한 압박이 되지 않도록 하루 노출 횟수 제한.
+</li>
+<li>위험: 지나치면 불쾌감과 환불 요구로 이어질 수 있음.
+</li></ul>
+<h3>아이디어 3. 확률 투명성을 상품화 ("보장 뽑기")</h3>
+<ul>
+<li>근거: 2월 확률 편향 사태로 신뢰가 흔들림.
+</li>
+<li>내용: 천장(보장 횟수)을 눈으로 확인할 수 있는 <strong>뽑기 진행 게이지</strong>를 노출하고, 소액 "천장 가속 패키지"를 판매.
+</li>
+<li>기대: 신뢰 회복 + 구매 목적이 분명해짐. 확률 공개 의무가 있는 국내 규정과도 방향이 같음.
+</li></ul>
+<h3>아이디어 4. 소액 구독형 "일일 출석 패스" 추가</h3>
+<ul>
+<li>현재 최저가가 6,600원이므로 그 아래 구간이 비어 있음 (앱스토어 목록 기준).
+</li>
+<li>내용: 1,100~3,300원대 월간 소액 패스(광고 제거 일부, 에너지 소량 등).
+</li>
+<li>기대: 결제 장벽을 낮춰 <strong>첫 결제 유저 비율</strong> 확대. 이후 VVIP로 전환 유도.
+</li></ul>
+<h3>아이디어 5. 시즌제 프로필·스킨 컬렉션</h3>
+<ul>
+<li>근거: 프로필 조건(다이아 10만 개 소비, 골드 1,000만 소비)이 이미 유저에게 과시 수단으로 작동.
+</li>
+<li>내용: <strong>시즌 한정 프로필/유닛 스킨</strong>을 시즌 패스의 마지막 보상으로 제공. 능력치가 없는 외형만 판매해 "페이투윈" 비판을 피함.
+</li>
+<li>기대: 과금 압박 없이 최상위 소비 유저 수요 흡수.
+</li></ul>
+<h3>아이디어 6. 콜라보 오프라인 → 첫 결제 연결</h3>
+<ul>
+<li>근거: 식품 콜라보 쿠폰으로 유입이 이미 일어남.
+</li>
+<li>내용: 쿠폰으로 들어온 신규에게 <strong>7일 한정 스타터 패키지</strong>를 노출. 쿠폰 보상이 무료의 기준선이 되므로 가격은 낮게.
+</li></ul>
+<h3>아이디어 7. 복귀 유저 맞춤 패키지</h3>
+<ul>
+<li>근거: 앱스토어 순위가 5~7위 박스권이라 신규보다 이탈·복귀 흐름 관리가 매출에 영향.
+</li>
+<li>내용: N일 미접속 후 복귀한 유저에게 <strong>놓친 성장 구간을 메우는 개인화 패키지</strong>를 기간 한정으로 노출.
+</li>
+<li>위험: 기존 유저가 복귀 대기를 하며 결제를 미룰 수 있음.
+</li></ul>
+<h3>아이디어 8. VIP·VVIP 연속 구독 보너스</h3>
+<ul>
+<li>근거: 편의 상품(VIP 6,600원 · VVIP 17,000원)이 핵심 과금 동선.
+</li>
+<li>내용: 연속 갱신 횟수에 따라 <strong>누적 보상</strong>(외형 프로필, 소량 재화)을 지급해 이탈 방지.
+</li>
+<li>위험: 스토어별 구독 방식(앱스토어 vs 구글 플레이패스)에 따라 구현 난이도가 다름.
+</li></ul>
+<h3>우선순위 제안</h3>
+<div class="tw"><table><thead><tr><th>순위</th><th>아이디어</th><th>이유</th></tr></thead><tbody><tr><td>1</td><td>3. 확률 투명성 상품화</td><td>최근 신뢰 이슈에 직접 대응</td></tr><tr><td>2</td><td>1. 파트너 선물 과금</td><td>이 게임 고유의 협동 구조를 활용</td></tr><tr><td>3</td><td>5. 외형 시즌 컬렉션</td><td>위험이 적고 기존 소비 성향과 맞음</td></tr><tr><td>4</td><td>4. 소액 패스</td><td>진입 장벽 낮춤</td></tr><tr><td>5</td><td>2. 감정 트리거</td><td>효과는 크지만 반감 위험</td></tr><tr><td>6</td><td>6. 콜라보 연결</td><td>콜라보 빈도에 의존</td></tr><tr><td>7</td><td>8. 연속 구독 보너스</td><td>기존 VIP·VVIP 동선을 강화, 구현 난이도 보통</td></tr><tr><td>8</td><td>7. 복귀 유저 맞춤팩</td><td>이탈 데이터가 있어야 설계 가능</td></tr></tbody></table></div>
+<hr>
+<h2>한계</h2>
+<ul>
+<li>상품 가격은 앱스토어 목록 기준이며 구글 플레이 가격과 구성이 다를 수 있음. 판매량·매출 비중은 알 수 없음.
+</li>
+<li>패스/패키지 내용물(구성품)은 확인하지 못했음. "Trigger", "Treasure Open" 등의 설명은 이름에서 유추한 것.
+</li>
+<li>커뮤니티 공략은 시점이 오래된 것이 있어 현재 구성과 다를 수 있음.
+</li>
+<li>게임 내 상점을 직접 열어 상품 구성, 노출 시점, 확률 공개 화면을 확인하는 것이 다음 단계.
+</li></ul>
+<h2>참고 자료</h2>
+<ul>
+<li><a href="https://namu.wiki/w/%EC%9A%B4%EB%B9%A8%EC%A1%B4%EB%A7%8E%EA%B2%9C" target="_blank" rel="noopener">운빨존많겜 - 나무위키</a>
+</li>
+<li><a href="https://apps.apple.com/kr/app/%EC%9A%B4%EB%B9%A8%EC%A1%B4%EB%A7%8E%EA%B2%9C/id6482291732" target="_blank" rel="noopener">운빨존많겜 - App Store</a>
+</li>
+<li><a href="https://gall.dcinside.com/mgallery/board/view/?id=onlyluckygame&amp;no=983372" target="_blank" rel="noopener">뉴비용 공략 - 운빨존많겜 마이너 갤러리</a>
+</li>
+<li><a href="https://v.daum.net/v/bIMj6JqFHy" target="_blank" rel="noopener">룬 핵 논란 관련 보도 (다음)</a>
+</li>
+<li><a href="https://sensortower.com/ko/blog/Lucky-Defense-has-become-the-highest-grossing-Korean-strategy-game" target="_blank" rel="noopener">Lucky Defense, 한국 최고 매출 전략 게임 - 센서타워</a>
+</li>
+<li><a href="https://gall.dcinside.com/mgallery/board/view/?id=onlyluckygame&amp;no=1113840" target="_blank" rel="noopener">뉴비 초반 가이드(과금, 재화 사용) - 운빨존많겜 마이너 갤러리</a>
+</li>
+<li><a href="https://gall.dcinside.com/mgallery/board/view/?id=onlyluckygame&amp;no=1024233" target="_blank" rel="noopener">카스트별 과금 유형 추천 - 운빨존많겜 마이너 갤러리</a>
+</li></ul>
+</article>
+<footer>&copy; 2026 김예찬</footer>
+</div>
+</body>
+</html>
